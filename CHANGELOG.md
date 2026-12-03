@@ -1,3 +1,10 @@
+# Release 3.5.2
+
+### Bug Fixes
+
+* **core:** Validate the resolved request target before dispatch ([#46077](https://github.com/n8n-io/n8n/issues/46077)) ([fc63a08](https://github.com/n8n-io/n8n/commit/fc63a08e93789aef8a6db0335a3b9342bf83be4b))
+
+
 # Release 3.5.1
 
 ### Bug Fixes
