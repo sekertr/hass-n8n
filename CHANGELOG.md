@@ -1,3 +1,10 @@
+# Release 3.7.4
+
+### Bug Fixes
+
+* **Formstack Trigger Node:** Register webhooks with a handshake key ([#48134](https://github.com/n8n-io/n8n/issues/48134)) ([2f0c451](https://github.com/n8n-io/n8n/commit/2f0c451eec9fce8b0e2d7c0e99e54d0a2d019beb))
+
+
 # Release 3.7.3
 
 ### Bug Fixes
